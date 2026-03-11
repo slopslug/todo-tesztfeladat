@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773222670701,
+      "tag": "0000_aspiring_karen_page",
+      "breakpoints": true
+    }
+  ]
+}
